@@ -48,6 +48,11 @@ def collect_family_data():
     
     family['children']['total_grandsons_via_sons'] = total_grandsons_via_sons
     family['children']['total_granddaughters_via_sons'] = total_granddaughters_via_sons
+    
+    family['siblings'] = {}
+    family['siblings']['brothers'] = int(input("Hoeveel broers heeft de erflater?"))
+    family['siblings']['sisters'] = int(input("Hoeveel zusters heeft de erflater?"))
+
     return family 
 
 def main():
