@@ -51,7 +51,7 @@ def collect_family_data():
     
     family['siblings'] = {}
     family['siblings']['brothers'] = int(input("Hoeveel broers heeft de erflater?"))
-    family['siblings']['sisters'] = int(input("Hoeveel zusters heeft de erflater?"))
+    family['siblings']['sisters'] = int(input("Hoeveel zussen heeft de erflater?"))
 
     return family 
 
