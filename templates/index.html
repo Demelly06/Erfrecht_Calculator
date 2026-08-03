@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Islamitisch Erfrecht</title>
+</head>
+<body>
+<h2>Islamitisch Erfrecht Calculator</h2>
+
+<form method="post">
+    <label><input type="checkbox" name="echtgenoot"> Echtgenoot</label><br>
+    <label><input type="checkbox" name="echtgenote"> Echtgenote</label><br><br>
+
+    Vader leeft: <input type="checkbox" name="father"><br>
+    Moeder leeft: <input type="checkbox" name="mother"><br><br>
+
+    Zonen: <input type="number" name="sons" value="0"><br>
+    Dochters: <input type="number" name="daughters" value="0"><br><br>
+
+    Broers: <input type="number" name="brothers" value="0"><br>
+    Zussen: <input type="number" name="sisters" value="0"><br><br>
+
+    <button type="submit">Bereken</button>
+</form>
+
+{% if inheritance %}
+<h3>Resultaat</h3>
+<ul>
+    {% for heir, share in inheritance.items() %}
+        <li>
+        {{ heir }}:
+        {% if share.__class__.__name__ == "Fraction" %}
+            {{ share }}
+        {% else %}
+            tasīb
+        {% endif %}
+        </li>
+    {% endfor %}
+</ul>
+{% endif %}
+
+</body>
+</html>
